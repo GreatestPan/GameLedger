@@ -1,0 +1,12 @@
+spring:
+  profiles:
+    active: local
+  application:
+    name: gameledger
+  datasource:
+    url: jdbc:mysql://localhost:3306/gameledger?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
